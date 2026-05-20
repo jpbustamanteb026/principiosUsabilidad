@@ -1,0 +1,124 @@
+a:hover,
+button:hover {
+  cursor: url("../../public/assets/img/puntero-windows95/Cursor_15.cur"), auto;
+}
+
+.fase-activa {
+  padding-block: 4px;
+  background: rgb(98, 98, 98);
+}
+
+.dot {
+  width: 10px;
+  height: 10px;
+  border-radius: calc(1px * infinity);
+  background-color: rgba(255, 255, 255, 0.2);
+  transition: background-color 0.3s ease;
+}
+
+.dot-active {
+  background-color: white;
+}
+
+#numberTime {
+  display: flex;
+  gap: 8px;
+}
+
+#header-reloj {
+  display: flex;
+  width: 100%;
+  height: 35px;
+}
+
+#focusTime {
+  display: flex;
+  width: 100%;
+  justify-content: center;
+  align-items: center;
+}
+
+#focusTime:hover {
+  cursor: url("../../public/assets/img/puntero-windows95/Cursor_15.cur"), auto;
+  background-color: rgb(98, 98, 98);
+}
+
+#shortTime {
+  display: flex;
+  width: 100%;
+  justify-content: center;
+  align-items: center;
+}
+
+#shortTime:hover {
+  cursor: url("../../public/assets/img/puntero-windows95/Cursor_15.cur"), auto;
+  background-color: rgb(98, 98, 98);
+}
+
+#reloj {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+#cuerpo {
+  display: flex;
+  gap: 40px;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 400px;
+  margin-block: 20px;
+  background-color: #808080;
+  color: black;
+  padding: 20px;
+}
+
+#contador {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+#timer {
+  font-size: 40px;
+}
+
+#footer-reloj {
+  display: flex;
+  gap: 48px;
+}
+
+#footer-reloj button {
+  display: flex;
+  gap: 48px;
+  background: none;
+  border: none;
+  padding: 8px;
+}
+
+#reset button:hover {
+  background-color: rgb(98, 98, 98);
+  border-radius: calc(1px * infinity);
+}
+
+#play button {
+  background: rgb(195, 180, 125);
+  width: 100px;
+  display: flex;
+  justify-content: center;
+}
+
+#play button:hover {
+  background: rgb(153, 139, 95);
+  width: 100px;
+  display: flex;
+  justify-content: center;
+}
+
+#skip button:hover {
+  background-color: rgb(98, 98, 98);
+}

@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="shortcut icon" href="./src/favicon.ico" type="image/x-icon" />
+    <title>Proyecto JS Moderno</title>
+    <link rel="stylesheet" href="./src/reset.css" />
+    <link rel="stylesheet" href="./src/styles/style.css" />
+    <link rel="stylesheet" href="./src/styles/mainPage.css" />
+  </head>
+  <body class="top">
+    <div id="header-placeholder"></div>
+    <div class="pagina">
+      <main>
+        <section class="carrousel">
+          <button class="carrousel-btn prev-btn"><</button>
+          <ul>
+            <li>
+              <img src="./public/assets/img/carrousel/tron.webp" alt="cielo" />
+            </li>
+
+            <li>
+              <img
+                src="./public/assets/img/carrousel/tronEnemy.webp"
+                alt="cielo"
+              />
+            </li>
+          </ul>
+          <button class="carrousel-btn next-btn">></button>
+          <div class="indicators"></div>
+        </section>
+        <div class="contenido">
+          <div class="articulos"></div>
+
+          <!--
+
+            SIGUIENTE COLUMNA
+
+          -->
+
+          <aside>
+            <section class="quien-soy">
+              <h3>¿Quién soy?</h3>
+              <img src="./public/assets/img/quienSoy.webp" alt="" />
+              <p>
+                Vivo en Cali, Colombia.
+                <br /><br />Soy ingeniero multimedia graduado de la universidad
+                San Buenaventura Cali. <br /><br />Me enfoco en el desarrollo
+                Frontend, acompañado de los principios UI/UX
+              </p>
+            </section>
+            <section class="identificate">
+              <h3>Identificate</h3>
+              <form id="formulario-login">
+                <label for="name">Nombre</label>
+                <input type="text" name="name" />
+                <label for="email">Correo</label>
+                <input type="email" name="email" />
+                <label for="pass">Contraseña</label>
+                <input type="password" name="pass" />
+                <input
+                  type="submit"
+                  value="Entrar"
+                  class="btn-entrar"
+                  id="btnSubmit"
+                />
+              </form>
+              <div id="mensaje"></div>
+            </section>
+          </aside>
+        </div>
+      </main>
+    </div>
+    <div id="footer-placeholder"></div>
+
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>
+
+<!--
+
+<header> → cabecera de la página (logo, nav)
+<nav> → menú de navegación
+<main> → contenido principal de la página
+<footer> → pie de página
+<section> → sección temática con sentido propio
+<article> → contenido independiente (un post, una noticia)
+<aside> → contenido secundario (sidebar)
+
+Regla práctica para elegir:
+
+¿Es navegación? → <nav>
+¿Es un post/noticia independiente? → <article>
+¿Es una sección temática? → <section>
+¿Es contenido secundario al lado? → <aside>
+¿No encaja en ninguna? → <div>
+Mirando el diseño del proyecto, puedo ver claramente:
+
+-->

@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>RELOJ</title>
+    <link rel="stylesheet" href="./src/reset.css" />
+    <link rel="stylesheet" href="./src/styles/style.css" />
+    <link rel="stylesheet" href="./src/styles/reloj.css" />
+  </head>
+  <body>
+    <div id="header-placeholder"></div>
+    <div class="pagina">
+      <div id="reloj">
+        <h2>POMODORO</h2>
+        <div id="cuerpo">
+          <div id="header-reloj">
+            <div id="focusTime">
+              <img src="./public/assets/img/pomodoro/clock.svg" alt="" />
+            </div>
+            <div id="shortTime">
+              <img src="./public/assets/img/pomodoro/cofee.svg" alt="" />
+            </div>
+          </div>
+          <div id="contador">
+            <div id="timer">25 : 00</div>
+            <div id="numberTime"></div>
+          </div>
+
+          <!--FOOTER RELOJ-->
+          <div id="footer-reloj">
+            <div id="reset">
+              <button id="resetButton">
+                <img src="./public/assets/img/pomodoro/refresh.svg" alt="" />
+              </button>
+            </div>
+
+            <div id="play">
+              <button type="button" id="playButton">
+                <img src="./public/assets/img/pomodoro/play.svg" alt="" />
+              </button>
+            </div>
+
+            <div id="skip">
+              <button type="button" id="skipButton">
+                <img src="./public/assets/img/pomodoro/skip.svg" alt="" />
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div id="footer-placeholder"></div>
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>

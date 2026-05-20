@@ -1,0 +1,46 @@
+.pagina {
+  padding-block: 32px;
+  padding-inline: 12px;
+}
+
+.contenedor {
+  position: relative;
+}
+
+.titulo {
+  padding: 12px 20px;
+  font-size: 30px;
+  cursor: url("../../public/assets/img/puntero-windows95/Cursor_15.cur"), auto;
+}
+
+.titulo::after {
+  content: "+";
+  position: absolute;
+  right: 4px;
+}
+
+.texto {
+  max-height: 0;
+  text-align: justify;
+  padding-bottom: 0;
+  overflow: hidden;
+  transition: max-height 0.3s ease-out;
+  padding: 0 8px;
+}
+
+.texto p {
+  font-size: 25px;
+  margin-bottom: 12px;
+}
+.activo .texto {
+  max-height: 300px;
+}
+
+.activo .titulo::after {
+  content: "-";
+}
+
+#acordeon h1 {
+  text-align: center;
+  margin-bottom: 12px;
+}

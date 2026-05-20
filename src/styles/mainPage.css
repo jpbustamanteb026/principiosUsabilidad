@@ -1,0 +1,256 @@
+a:hover,
+button:hover {
+  cursor: url("../../public/assets/img/puntero-windows95/Cursor_15.cur"), auto;
+}
+
+.contenido {
+  display: flex;
+  flex-direction: row;
+  gap: 8px;
+  text-align: justify;
+  justify-content: end;
+}
+
+aside {
+  width: 40%;
+  height: fit-content;
+  justify-content: end;
+  border: 1px solid black;
+  margin-right: 12px;
+  padding-block: 4px;
+  max-width: 240px;
+  margin-bottom: 32px;
+}
+
+/* CLASES */
+
+#formulario-login {
+  padding: 4px;
+}
+
+/* SEARCHBOX */
+
+#searchbox {
+  text-align: end;
+  width: fit-content;
+  margin-left: auto;
+  margin-right: 8px;
+  display: flex;
+  flex-direction: row;
+  border: 1px solid black;
+}
+
+#searchbox input {
+  width: 100%;
+}
+
+/* CARROUSEL */
+
+/*
+display: block; o display: inline-block;
+width: 100%;
+max-width: 100%;
+height: auto;
+object-fit: cover; / contain;
+object-position: center;
+aspect-ratio: 16 / 9; (o la proporción que necesites)
+border-radius: ...;
+box-shadow: ...;
+*/
+
+.carrousel {
+  position: relative;
+}
+
+.carrousel ul {
+  display: flex;
+  padding: 0;
+  width: 100%;
+  margin-bottom: 10px;
+  overflow-x: hidden;
+  scroll-snap-type: x;
+  scrollbar-width: none;
+}
+
+.carrousel li {
+  list-style-type: none;
+  background-color: 000000;
+  border: 1px solid #dddddd;
+  flex: 0 0 100%;
+}
+
+.carrousel ul li img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+}
+
+.carrousel-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background-color: rgba(0, 0, 0, 0.5);
+  color: white;
+  border: none;
+  font-size: 2rem;
+  padding: 10px;
+  z-index: 10;
+}
+
+.carrousel-btn:hover {
+  background-color: rgba(0, 0, 0, 0.8);
+}
+
+.prev-btn {
+  left: 10px;
+}
+
+.next-btn {
+  right: 10px;
+}
+
+.indicators {
+  display: flex;
+  justify-content: center;
+  cursor: url("../../public/assets/img/puntero-windows95/Cursor_15.cur"), auto;
+  margin-bottom: 12px;
+}
+
+.indicators span {
+  height: 10px;
+  width: 10px;
+  background-color: rgb(187, 187, 187);
+  border-radius: calc(1px * infinity);
+  margin-right: 4px;
+}
+
+.indicators span.active {
+  background-color: gray;
+}
+
+/* ARTICULOS */
+
+/*
+Para truncar un párrafo en una sola línea
+overflow: hidden;
+text-overflow: ellipsis;
+white-space: nowrap;
+
+Para limitar texto en varias líneas
+display: -webkit-box;
+-webkit-box-orient: vertical;
+-webkit-line-clamp: 3;
+overflow: hidden;
+
+Para controlar el salto de línea y el corte de palabras
+white-space: normal;
+overflow-wrap: break-word;
+word-break: break-word;
+word-break: break-all;
+hyphens: auto;
+
+Para limitar el ancho o alto
+max-width: 600px;
+max-height: 200px;
+line-height: 1.5;
+padding, margin
+*/
+
+.articulo {
+  border: 1px solid black;
+  margin: 4px 12px 20px 12px;
+}
+
+.titulo-articulo {
+  text-align: start;
+  background-color: #808080;
+  padding-block: 4px;
+  padding-inline: 4px;
+}
+
+.subtitulo {
+  color: gray;
+  padding-inline: 4px;
+}
+
+.articulo p {
+  margin: 0 4px 0 0;
+}
+
+.btn {
+  display: flex;
+  margin-left: 4px;
+  margin-bottom: 4px;
+}
+
+.btn .texto-enlace {
+  color: #808080;
+}
+
+.footer-articulos {
+  background-color: #808080;
+}
+
+.footer-articulos {
+  background-color: #808080;
+  display: flex;
+}
+
+.footer-articulos #autor-post {
+  color: white;
+}
+
+.quien-soy {
+  margin-bottom: 20px;
+  text-align: start;
+}
+
+.quien-soy img,
+.quien-soy p {
+  padding: 4px;
+}
+
+.quien-soy h3,
+.identificate h3 {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.quien-soy h3::before,
+.quien-soy h3::after,
+.identificate h3::before,
+.identificate h3::after {
+  content: "";
+  flex: 1;
+  height: 8px;
+  background-color: rgb(223, 223, 223);
+}
+
+.identificate input {
+  width: 100%;
+}
+
+.btn-entrar {
+  align-items: center;
+  justify-content: center;
+  height: 40px;
+  margin-top: 20px;
+  cursor: url("../../public/assets/img/puntero-windows95/Cursor_15.cur"), auto;
+}
+
+.texto-aviso {
+  color: #2ecc71;
+  font-weight: bold;
+  margin-top: 10px;
+  text-align: center;
+}
+
+.texto-error {
+  opacity: 100%;
+  color: #cc2e2e;
+  font-weight: bold;
+  margin-top: 10px;
+  text-align: center;
+  transition: opacity 0.3s ease-out;
+}

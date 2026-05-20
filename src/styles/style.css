@@ -1,0 +1,130 @@
+body {
+  height: 100%;
+  background-color: #808080;
+  cursor: url("../../public/assets/img/puntero-windows95/arrow.cur"), auto;
+  font-family: Tahoma, "Segoe UI", Geneva, Verdana, sans-serif;
+}
+
+a:hover,
+button:hover {
+  cursor: url("../../public/assets/img/puntero-windows95/Cursor_15.cur"), auto;
+}
+
+footer {
+  display: flex;
+  justify-content: space-between;
+  color: black;
+  padding: 12px;
+  margin-inline: 80px;
+}
+
+footer a {
+  color: white;
+  text-decoration: none;
+  display: flex;
+}
+
+footer p {
+  color: black;
+  text-decoration: none;
+}
+
+/* CLASES */
+.pagina {
+  background-color: white;
+  margin-inline: 80px;
+  margin-bottom: 0px;
+  border: 2px solid black;
+}
+
+.nav-links {
+  margin-inline: 80px;
+  display: flex;
+  align-items: center;
+  margin-block: 4px;
+  background-color: #aaaaaa;
+  font-size: 16px;
+}
+
+.nav-links ul {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links li {
+  display: flex;
+  text-align: center;
+  align-content: center;
+  height: 40px;
+  width: fit-content;
+
+  border-right: 1px solid black;
+
+  overflow: hidden;
+}
+
+.nav-links li:hover {
+  background-color: #165386;
+}
+
+.nav-links a {
+  text-decoration: none;
+  text-align: center;
+  margin-inline: 0px;
+  color: black;
+  width: 100%;
+  height: 100%;
+  align-content: center;
+  padding-inline: 20px;
+}
+
+.nav-links li:hover a {
+  color: white;
+}
+
+.no-busqueda {
+  font-size: 25px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 50vw;
+  height: 50vh;
+}
+
+.no-busqueda a {
+  text-decoration: underline;
+  color: black;
+}
+
+/* ID'S */
+
+#redes-header {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  padding-block: 12px;
+}
+
+#redes-header a {
+  display: flex;
+  color: black;
+  text-decoration: none;
+}
+
+#redes-header a p {
+  display: flex;
+  color: white;
+}
+
+#tituloPrincipal {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-inline: 80px;
+}
+
+#tituloPrincipal img {
+  object-fit: cover;
+}
